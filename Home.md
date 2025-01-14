@@ -14,7 +14,10 @@ Self explanatory, it exits the program.
 Connects to your IMAP email provider.  
 The following image shows the settings for outlook.com.  
 ![image](https://github.com/user-attachments/assets/f22a368d-08eb-4d45-952f-503724b549a1)  
-When you hit OK, your system browser will be used to perform the OAUTH2 authentication and authorisation.
+When you hit OK, your system browser will be used to perform the OAUTH2 authentication and authorisation.  
+The 1st time you run the app, you will be prompted (after choosing your account) to allow access as follows:  
+![image](https://github.com/user-attachments/assets/fd389258-0075-4cd8-8279-3c5eade2fff1)  
+
 
 If you are using clear text authentication, then configure it like this:  
 ![image](https://github.com/user-attachments/assets/44a4cd34-54cb-41c4-a512-bc54ba07b66e)
